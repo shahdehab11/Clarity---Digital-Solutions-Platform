@@ -1,4 +1,7 @@
 /***** Global Style *****/
+html{
+  scroll-behavior: smooth;
+}
 :root {
   --main-color: #ea580c;
   --color-white: #fff;

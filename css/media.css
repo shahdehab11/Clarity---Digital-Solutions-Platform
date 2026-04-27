@@ -1,4 +1,11 @@
 @media screen and (min-width: 576px) {
+  nav .dropdown-menu{
+
+    max-height: 60vh; 
+        overflow: auto; 
+        
+  }
+  
 }
 @media screen and (min-width: 768px) {
   
@@ -37,7 +44,10 @@
   .my-nav .nav-link.active::after{
     width: 100%;
   }
- 
+ nav .dropdown-menu{
+  max-height: none;
+  overflow: visible;
+ }
 
 }
 @media screen and (min-width: 1200px) {
